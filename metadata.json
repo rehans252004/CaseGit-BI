@@ -1,0 +1,6 @@
+{
+  "name": "TeamSheet AI",
+  "description": "An AI-powered collaborative spreadsheet built for student teams and team leaders with real Excel formulas generated and explained in plain English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
